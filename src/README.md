@@ -2,7 +2,7 @@
 
 Uma aplicação FastAPI super simples que permite aos alunos visualizar e se inscrever em atividades extracurriculares.
 
-## Funcionalidades
+## Funcionalidade
 
 - Visualizar todas as atividades extracurriculares disponíveis
 - Inscrever-se em atividades
